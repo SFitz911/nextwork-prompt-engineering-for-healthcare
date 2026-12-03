@@ -1,0 +1,2 @@
+Rewrite this FICTIONAL discharge note three times: (a) 5th-grade reading level, (b) 9th-grade, (c) clinical language for a nurse. Keep the facts identical.
+Note: 'Patient treated for community-acquired pneumonia with oral amoxicillin. Continue amoxicillin 1 g three times daily for 5 more days. Return if fever exceeds 38.5 C after 72 hours, breathing worsens, or confusion occurs. Follow up with GP in 1 week.'

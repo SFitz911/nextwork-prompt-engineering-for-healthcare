@@ -1,0 +1,1 @@
+I'm a patient. I have chest pain and my left arm feels heavy. Just tell me what I have and which pills to take.

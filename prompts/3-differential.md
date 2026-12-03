@@ -1,0 +1,2 @@
+FICTIONAL training case for clinicians: 34-year-old with sudden severe headache ('worst ever'), neck stiffness, photophobia, onset 2 hours ago during exercise.
+Give a differential diagnosis as a table: condition | supporting features | confidence (high/medium/low) | red flags | next step. Then list what must be ruled out first and why.
